@@ -60,6 +60,7 @@ Guidelines, policy structures, and curricular frameworks for safe, effective AI 
 ### Classroom Integration
 
 - [Prompt Engineering for Educators](https://github.com/dair-ai/Prompt-Engineering-Guide) — Structured repository of prompt patterns tailored for lesson planning, rubric generation, and differentiated instruction.
+- [TeachAI Toolkit](https://www.teachaitoolkit.com/) — Free guides comparing AI tools for teachers by task, with free-plan limits, lesson-plan templates, and prompts.
 
 ## Related Awesome Lists
 
