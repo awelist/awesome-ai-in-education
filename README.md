@@ -39,6 +39,7 @@ Software tools, grading automation, and knowledge tracing models for evaluating 
 - [pyBKT](https://github.com/CAI-BKT/pyBKT) — Python library implementing Bayesian Knowledge Tracing models to predict student mastery over time.
 - [EDNet Data Pipeline](https://github.com/riiid/ednet) — Processing toolset for large-scale student interaction datasets targeting knowledge tracing algorithms.
 - [GradeScope AI Utilities](https://github.com/gradescope) — Algorithmic helper scripts for computer vision-assisted handwritten submission indexing and automated rubric grading.
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) — Open 15-language health education platform featuring 52 evidence-based quizzes across 28 specialties, 60 validated clinical calculators, public methodology dossiers, and 5 CC-BY-4.0 clinical AI agent skills (Zero-PHI, educational reference only).
 
 ## Open Datasets & Benchmarks
 
