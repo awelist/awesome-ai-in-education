@@ -39,6 +39,7 @@ Software tools, grading automation, and knowledge tracing models for evaluating 
 - [pyBKT](https://github.com/CAI-BKT/pyBKT) — Python library implementing Bayesian Knowledge Tracing models to predict student mastery over time.
 - [EDNet Data Pipeline](https://github.com/riiid/ednet) — Processing toolset for large-scale student interaction datasets targeting knowledge tracing algorithms.
 - [GradeScope AI Utilities](https://github.com/gradescope) — Algorithmic helper scripts for computer vision-assisted handwritten submission indexing and automated rubric grading.
+- [JLPT Read](https://jlptread.com/jlpt-reading) — Graded Japanese reading platform (JLPT N5–N1) with morphological furigana conversion, KanjiVG stroke order, audio narration, and free printable PDF worksheets (free tools & starter stories, optional Pro).
 
 ## Open Datasets & Benchmarks
 
